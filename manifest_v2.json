@@ -36,34 +36,34 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarKeys-0.1.1-release.rpk",
-      "versionCode": 11
+      "version": "0.1.3",
+      "file_name": "downloads/StarKeys-0.1.3-release.rpk",
+      "versionCode": 13
     },
     "xmb11": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarKeys-0.1.1-release.rpk",
-      "versionCode": 11
+      "version": "0.1.3",
+      "file_name": "downloads/StarKeys-0.1.3-release.rpk",
+      "versionCode": 13
     },
     "xmb11nfc": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarKeys-0.1.1-release.rpk",
-      "versionCode": 11
+      "version": "0.1.3",
+      "file_name": "downloads/StarKeys-0.1.3-release.rpk",
+      "versionCode": 13
     },
     "xmb9p": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarKeys-0.1.1-release.rpk",
-      "versionCode": 11
+      "version": "0.1.3",
+      "file_name": "downloads/StarKeys-0.1.3-release.rpk",
+      "versionCode": 13
     },
     "xmb10": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarKeys-0.1.1-release.rpk",
-      "versionCode": 11
+      "version": "0.1.3",
+      "file_name": "downloads/StarKeys-0.1.3-release.rpk",
+      "versionCode": 13
     },
     "xmb10nfc": {
-      "version": "0.1.1",
-      "file_name": "downloads/StarKeys-0.1.1-release.rpk",
-      "versionCode": 11
+      "version": "0.1.3",
+      "file_name": "downloads/StarKeys-0.1.3-release.rpk",
+      "versionCode": 13
     }
   },
   "ext": {
